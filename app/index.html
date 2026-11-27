@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家计本 · 家庭预算</title>
+<meta name="description" content="家计本：一个离线运行的家庭预算网站，记账、预算、统计都在本地完成，不上传、不联网。">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/"><span class="brand-mark">家</span><span class="brand-name">家计本</span><small>家庭预算</small></a>
+    <nav class="nav" aria-label="主要导航">
+      <a href="#/" data-view="dashboard">概览</a>
+      <a href="#/transactions" data-view="transactions">记账</a>
+      <a href="#/budgets" data-view="budgets">预算</a>
+      <a href="#/stats" data-view="stats">统计</a>
+      <a href="#/settings" data-view="settings">设置</a>
+    </nav>
+    <div class="month-picker" aria-label="选择月份">
+      <button id="prev-month" aria-label="上个月">‹</button>
+      <span id="month-label">本月</span>
+      <button id="next-month" aria-label="下个月">›</button>
+      <input type="month" id="month-input" aria-label="月份">
+      <button id="this-month" class="btn small">回到本月</button>
+    </div>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="footer">
+  <div class="wrap">
+    <p>家计本 · 数据只存在你自己的浏览器里（localStorage），不注册、不上传、不联网。先导出备份，再换设备。</p>
+    <p><a href="#/">概览</a> · <a href="#/transactions">记账</a> · <a href="#/budgets">预算</a> · <a href="#/stats">统计</a> · <a href="#/settings">设置</a></p>
+  </div>
+</footer>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
